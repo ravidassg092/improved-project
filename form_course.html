@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="container">
+    <h2>{{ title }}</h2>
+    <form method="post">
+      <label for="title">Title</label>
+      <input id="title" name="title" value="{{ data.title or '' }}" placeholder="Course title" required />
+
+      <label for="category">Category</label>
+      <input id="category" name="category" value="{{ data.category or '' }}" placeholder="Category" />
+
+      <label for="price">Price</label>
+      <input id="price" name="price" value="{{ data.price or '' }}" placeholder="Price" />
+
+      <label for="link">Link</label>
+      <input id="link" name="link" value="{{ data.link or '' }}" placeholder="URL" />
+
+      <label for="image_url">Image URL</label>
+      <input id="image_url" name="image_url" value="{{ data.image_url or '' }}" placeholder="Image URL" />
+
+      <button type="submit" aria-label="Save">Save</button>
+    </form>
+    <p><a href="{{ url_for('admin_courses') }}">Back to list</a></p>
+  </main>
+</body>
+</html>

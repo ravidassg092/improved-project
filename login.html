@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="container">
+    <h2>Admin Login</h2>
+    <p><a href="{{ url_for('home') }}" class="btn-link">&larr; Back to site</a></p>
+    <form method="post" class="admin-login-form">
+      <label for="pwd">Password</label>
+      <input id="pwd" name="password" type="password" placeholder="Enter admin password" required />
+      <button type="submit" class="btn-primary" aria-label="Login">Login</button>
+    </form>
+  </main>
+</body>
+</html>
